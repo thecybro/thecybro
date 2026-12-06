@@ -26,7 +26,7 @@ You can find my projects here;
 Let me just get into the projects I have made without much bs
 
 
-### [Rupple](https://github.com/thecybro/Rupple) or on [crates.io](https://crates.io/crates/rupple)
+### [Rupple](https://github.com/thecybro/rupple) or on [crates.io](https://crates.io/crates/rupple)
 > Programming language from scratch; with no external library/crate involved (at all, not even for small tasks)
 
 As you might already know that rust's rules and stuff in general frustate people quite a bit and rust is considered a hard language in general, so I started
