@@ -72,11 +72,10 @@ A Chrome extension that filters emotionally harmful content out of your feed usi
 
 ## Stack
 
-**Languages:** Rust • C • C++ • Python • TypeScript
+**Languages:** Rust • Python
 
-**Systems:** Tokio · Axum · Podman · Linux · WebAssembly
+**Systems:** Tokio · Axum · Linux
 
-**AI/ML:** PyTorch · Hugging Face · FastAPI
 
 ## Elsewhere
 
